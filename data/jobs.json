@@ -1,0 +1,114 @@
+[
+    {
+        "title": "electrician",
+        "description": "ajgsjxhjuydgyu",
+        "salary": 2,
+        "employer_id": 1,
+        "id": 1
+    },
+    {
+        "title": "plumber",
+        "description": "want  a plumber to repair tap of my bathroom",
+        "salary": 23,
+        "location": "delhi",
+        "required_skills": [
+            "Plumber"
+        ],
+        "duration": "One-time",
+        "employer_id": 1,
+        "status": "open",
+        "posted_date": "2025-03-04 18:23:12.125568",
+        "applications": [],
+        "id": 2
+    },
+    {
+        "title": "plumber",
+        "description": "need a plumber to repair my tap",
+        "salary": 13,
+        "location": "delhi",
+        "required_skills": [
+            "Plumber"
+        ],
+        "duration": "One-time",
+        "employer_id": 4,
+        "status": "open",
+        "posting_date": "2025-03-04",
+        "deadline": "2025-03-04",
+        "start_date": "2025-03-06",
+        "applications": [],
+        "is_expired": false,
+        "id": 3
+    },
+    {
+        "title": "need a plumber",
+        "description": "need a plumber to repair the tap of my wash basin",
+        "salary": 5,
+        "location": "mumbai",
+        "required_skills": [
+            "Plumber"
+        ],
+        "duration": "One-time",
+        "employer_id": 8,
+        "status": "open",
+        "posting_date": "2025-03-06",
+        "deadline": "2025-03-06",
+        "start_date": "2025-03-06",
+        "applications": [],
+        "is_expired": false,
+        "id": 4
+    },
+    {
+        "title": "need a plumber",
+        "description": "need a plumber to repair the tap of our wash basin",
+        "salary": 5,
+        "location": "mumbai",
+        "required_skills": [
+            "Plumber"
+        ],
+        "duration": "One-time",
+        "employer_id": 9,
+        "status": "open",
+        "posting_date": "2025-03-06",
+        "deadline": "2025-03-06",
+        "start_date": "2025-03-06",
+        "applications": [],
+        "is_expired": false,
+        "id": 5
+    },
+    {
+        "title": "labour",
+        "description": "need",
+        "salary": 399,
+        "location": "mmu",
+        "required_skills": [
+            "Plumber"
+        ],
+        "duration": "1 week",
+        "employer_id": 9,
+        "status": "open",
+        "posting_date": "2025-03-12",
+        "deadline": "2025-03-20",
+        "start_date": "2025-03-12",
+        "applications": [],
+        "is_expired": false,
+        "id": 6
+    },
+    {
+        "title": "carpenter",
+        "description": "want a skilled carpenter",
+        "salary": 5,
+        "location": "mumbai",
+        "required_skills": [
+            "Carpenter"
+        ],
+        "duration": "One-time",
+        "employer_id": 9,
+        "status": "open",
+        "posting_date": "2025-04-28",
+        "deadline": "2025-04-28",
+        "start_date": "2025-04-28",
+        "applications": [],
+        "is_expired": false,
+        "id": 7
+    }
+]

@@ -1,0 +1,130 @@
+[
+    {
+        "email": "srishika560@gmail.com",
+        "password": "123",
+        "user_type": "employer",
+        "id": 1
+    },
+    {
+        "first_name": "ram",
+        "last_name": "kumar",
+        "email": "rtsfhuauhk235@gmail.com",
+        "password": "123",
+        "user_type": "worker",
+        "trade_skills": [
+            "Plumber"
+        ],
+        "experience": 2,
+        "availability": [
+            "Part-time"
+        ],
+        "service_area": "mumbai",
+        "id": 2
+    },
+    {
+        "first_name": "mohan",
+        "last_name": "kumar",
+        "email": "srishika560@gamil.com",
+        "password": "123",
+        "user_type": "worker",
+        "trade_skills": [
+            "Welder"
+        ],
+        "experience": 0,
+        "service_area": "yamunanagar",
+        "availability_status": "Available",
+        "last_status_update": "2025-03-06 09:03:40.249205",
+        "id": 3,
+        "status_note": ""
+    },
+    {
+        "first_name": "raj",
+        "last_name": "kumar",
+        "email": "rishika123@gmail.com",
+        "password": "123",
+        "user_type": "employer",
+        "id": 4
+    },
+    {
+        "first_name": "modi",
+        "last_name": "nath",
+        "email": "srishika123@gmail.com",
+        "password": "123",
+        "user_type": "worker",
+        "trade_skills": [
+            "Painter",
+            "Auto Mechanic",
+            "Carpenter",
+            "Electrician"
+        ],
+        "experience": 1,
+        "service_area": "yamunanagar",
+        "availability_status": "Available",
+        "last_status_update": "2025-03-04 18:34:17.885126",
+        "id": 5
+    },
+    {
+        "first_name": "odi",
+        "last_name": "nath",
+        "email": "worker@gmail.com",
+        "password": "123",
+        "user_type": "worker",
+        "trade_skills": [
+            "Plumber",
+            "Electrician",
+            "Welder"
+        ],
+        "experience": 1,
+        "service_area": "yamunanagar",
+        "availability_status": "Available",
+        "last_status_update": "2025-03-04 18:35:51.944191",
+        "id": 6
+    },
+    {
+        "first_name": "Rishika ",
+        "last_name": "ashajh",
+        "email": "xyz@gmail.com",
+        "password": "1234",
+        "user_type": "worker",
+        "trade_skills": [
+            "Carpenter",
+            "Painter"
+        ],
+        "experience": 2,
+        "service_area": "yamunanagar",
+        "availability_status": "Available",
+        "last_status_update": "2025-03-05 15:30:54.729618",
+        "id": 7
+    },
+    {
+        "first_name": "rishika",
+        "last_name": "yu12eu",
+        "email": "srishika561@gmail.com",
+        "password": "123",
+        "user_type": "employer",
+        "id": 8
+    },
+    {
+        "first_name": "raj",
+        "last_name": "kumar",
+        "email": "raj@gmail.com",
+        "password": "123",
+        "user_type": "employer",
+        "id": 9
+    },
+    {
+        "first_name": "ram",
+        "last_name": "kumar",
+        "email": "ram@gmail.com",
+        "password": "123",
+        "user_type": "worker",
+        "trade_skills": [
+            "Plumber"
+        ],
+        "experience": 1,
+        "service_area": "mumbai",
+        "availability_status": "Available",
+        "last_status_update": "2025-03-06 09:40:29.728346",
+        "id": 10
+    }
+]
